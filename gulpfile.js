@@ -1,16 +1,15 @@
 "use strict";
 
 // Load plugins
-const autoprefixer = require("gulp-autoprefixer");
+const autoprefixer = require("autoprefixer");
 const browsersync = require("browser-sync").create();
 const cleanCSS = require("gulp-clean-css");
-const del = require("del");
+const fs = require("fs");
 const gulp = require("gulp");
 const header = require("gulp-header");
-const merge = require("merge-stream");
-const plumber = require("gulp-plumber");
+const postcss = require("gulp-postcss");
 const rename = require("gulp-rename");
-const sass = require("gulp-sass");
+const sass = require("gulp-sass")(require("sass"));
 const uglify = require("gulp-uglify");
 
 // Load package.json for banner
@@ -44,43 +43,45 @@ function browserSyncReload(done) {
 
 // Clean vendor
 function clean() {
-  return del(["./vendor/"]);
+  return fs.promises.rm("./vendor/", { recursive: true, force: true });
+}
+
+// Copy files as binary: gulp 5 decodes them as UTF-8 by default, which corrupts fonts
+function copy(globs, dest) {
+  return gulp.src(globs, { encoding: false }).pipe(gulp.dest(dest));
 }
 
 // Bring third party dependencies from node_modules into vendor directory
-function modules() {
-  // Bootstrap
-  var bootstrap = gulp.src('./node_modules/bootstrap/dist/**/*')
-    .pipe(gulp.dest('./vendor/bootstrap'));
-  // Font Awesome
-  var fontAwesome = gulp.src('./node_modules/@fortawesome/**/*')
-    .pipe(gulp.dest('./vendor'));
-  // jQuery Easing
-  var jqueryEasing = gulp.src('./node_modules/jquery.easing/*.js')
-    .pipe(gulp.dest('./vendor/jquery-easing'));
-  // jQuery
-  var jquery = gulp.src([
+const modules = gulp.parallel(
+  function bootstrap() {
+    return copy('./node_modules/bootstrap/dist/**/*', './vendor/bootstrap');
+  },
+  function fontAwesome() {
+    return copy('./node_modules/@fortawesome/**/*', './vendor');
+  },
+  function jqueryEasing() {
+    return copy('./node_modules/jquery.easing/*.js', './vendor/jquery-easing');
+  },
+  function jquery() {
+    return copy([
       './node_modules/jquery/dist/*',
       '!./node_modules/jquery/dist/core.js'
-    ])
-    .pipe(gulp.dest('./vendor/jquery'));
-  return merge(bootstrap, fontAwesome, jquery, jqueryEasing);
-}
+    ], './vendor/jquery');
+  }
+);
 
 // CSS task
-function css() {
+function css(done) {
   return gulp
     .src("./scss/**/*.scss")
-    .pipe(plumber())
     .pipe(sass({
-      outputStyle: "expanded",
-      includePaths: "./node_modules",
-    }))
-    .on("error", sass.logError)
-    .pipe(autoprefixer({
-      browsers: ['last 2 versions'],
+      style: "expanded",
+      loadPaths: ["./node_modules"],
+    }).on("error", done)) // end the task on errors, or watch would stay stuck
+    .pipe(postcss([autoprefixer({
+      overrideBrowserslist: ['last 2 versions'],
       cascade: false
-    }))
+    })]))
     .pipe(header(banner, {
       pkg: pkg
     }))
@@ -94,15 +95,15 @@ function css() {
 }
 
 // JS task
-function js() {
+function js(done) {
   return gulp
     .src([
       './js/*.js',
       '!./js/*.min.js',
       '!./js/contact_me.js',
       '!./js/jqBootstrapValidation.js'
-    ])
-    .pipe(uglify())
+    ]).on("error", done) // a failed uglify also errors its source stream
+    .pipe(uglify({ module: false }).on("error", done))
     .pipe(header(banner, {
       pkg: pkg
     }))
@@ -116,7 +117,7 @@ function js() {
 // Watch files
 function watchFiles() {
   gulp.watch("./scss/**/*", css);
-  gulp.watch("./js/**/*", js);
+  gulp.watch(["./js/**/*", "!./js/**/*.min.js"], js);
   gulp.watch("./**/*.html", browserSyncReload);
 }
 

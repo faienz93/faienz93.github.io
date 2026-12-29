@@ -1,11 +1,11 @@
 /*!
  * Start Bootstrap - Antonio Faienza - Portfolio v5.0.5 (https://startbootstrap.com/template-overviews/resume)
- * Copyright 2013-2020 Start Bootstrap
+ * Copyright 2013-2026 Start Bootstrap
  * Licensed under MIT (https://github.com/BlackrockDigital/antoniofaienza-portfolio/blob/master/LICENSE)
  */
 
 body {
-  font-family: 'Muli', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  font-family: "Muli", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   padding-top: 54px;
   color: #868e96;
 }
@@ -16,14 +16,13 @@ body {
     padding-left: 17rem;
   }
 }
-
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
-  font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  font-family: "Saira Extra Condensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-weight: 700;
   text-transform: uppercase;
   color: #343a40;
@@ -50,14 +49,14 @@ p.lead {
 .subheading {
   text-transform: uppercase;
   font-weight: 500;
-  font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  font-family: "Saira Extra Condensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 1.5rem;
 }
 
 .heading {
   text-transform: uppercase;
   font-weight: 500;
-  font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  font-family: "Saira Extra Condensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 2.5rem;
 }
 
@@ -73,11 +72,9 @@ p.lead {
   line-height: 3.5rem;
   margin-right: 1rem;
 }
-
 .social-icons a:last-child {
   margin-right: 0;
 }
-
 .social-icons a:hover {
   background-color: #5e85b9;
 }
@@ -85,7 +82,6 @@ p.lead {
 .dev-icons {
   font-size: 3rem;
 }
-
 .dev-icons .list-inline-item i:hover {
   color: #5e85b9;
 }
@@ -103,9 +99,8 @@ p.lead {
   letter-spacing: 0.05rem;
   text-transform: uppercase;
 }
-
 #sideNav .navbar-toggler:focus {
-  outline-color: #93add0;
+  outline-color: rgb(57.7718360071%, 68.0010185893%, 81.6399286988%);
 }
 
 @media (min-width: 992px) {
@@ -163,13 +158,11 @@ p.lead {
     display: block;
   }
 }
-
 section.resume-section {
   padding-top: 5rem !important;
   padding-bottom: 5rem !important;
   max-width: 75rem;
 }
-
 section.resume-section .resume-item .resume-date {
   min-width: none;
 }
@@ -182,14 +175,12 @@ section.resume-section .resume-item .resume-date {
     min-width: 18rem;
   }
 }
-
 @media (min-width: 992px) {
   section.resume-section {
     padding-top: 3rem !important;
     padding-bottom: 3rem !important;
   }
 }
-
 .bg-primary {
   background-color: #5e85b9 !important;
 }
@@ -201,16 +192,14 @@ section.resume-section .resume-item .resume-date {
 a {
   color: #5e85b9;
 }
-
 a:hover, a:focus, a:active {
-  color: #3d608d;
+  color: rgb(24.064171123%, 37.4713521772%, 55.3475935829%);
 }
 
 #portfolio .portfolio-item {
   right: 0;
   margin: 0 0 15px;
 }
-
 #portfolio .portfolio-item .portfolio-link {
   position: relative;
   display: block;
@@ -218,7 +207,6 @@ a:hover, a:focus, a:active {
   margin: 0 auto;
   cursor: pointer;
 }
-
 #portfolio .portfolio-item .portfolio-link .portfolio-hover {
   position: absolute;
   width: 100%;
@@ -228,11 +216,9 @@ a:hover, a:focus, a:active {
   opacity: 0;
   background: rgba(94, 133, 185, 0.9);
 }
-
 #portfolio .portfolio-item .portfolio-link .portfolio-hover:hover {
   opacity: 1;
 }
-
 #portfolio .portfolio-item .portfolio-link .portfolio-hover .portfolio-hover-content {
   font-size: 20px;
   position: absolute;
@@ -243,16 +229,13 @@ a:hover, a:focus, a:active {
   text-align: center;
   color: white;
 }
-
 #portfolio .portfolio-item .portfolio-link .portfolio-hover .portfolio-hover-content i {
   margin-top: -12px;
 }
-
 #portfolio .portfolio-item .portfolio-link .portfolio-hover .portfolio-hover-content h3,
 #portfolio .portfolio-item .portfolio-link .portfolio-hover .portfolio-hover-content h4 {
   margin: 0;
 }
-
 #portfolio .portfolio-item .portfolio-caption {
   max-width: 400px;
   margin: 0 auto;
@@ -260,18 +243,15 @@ a:hover, a:focus, a:active {
   text-align: center;
   background-color: #fff;
 }
-
 #portfolio .portfolio-item .portfolio-caption h4 {
   margin: 0;
   text-transform: none;
 }
-
 #portfolio .portfolio-item .portfolio-caption p {
   font-size: 16px;
   font-style: italic;
   margin: 0;
 }
-
 #portfolio * {
   z-index: 2;
 }
@@ -281,49 +261,39 @@ a:hover, a:focus, a:active {
     margin: 0 0 30px;
   }
 }
-
 .portfolio-modal {
   padding-right: 0px !important;
 }
-
 .portfolio-modal .modal-dialog {
   margin: 1rem;
   max-width: 100vw;
 }
-
 .portfolio-modal .modal-content {
   padding: 100px 0;
   text-align: center;
 }
-
 .portfolio-modal .modal-content h2 {
   font-size: 3em;
   margin-bottom: 15px;
 }
-
 .portfolio-modal .modal-content p {
   margin-bottom: 30px;
 }
-
 .portfolio-modal .modal-content p.item-intro {
   font-size: 16px;
   font-style: italic;
   margin: 20px 0 30px;
 }
-
 .portfolio-modal .modal-content ul.list-inline {
   margin-top: 0;
   margin-bottom: 30px;
 }
-
 .portfolio-modal .modal-content img {
   margin-bottom: 30px;
 }
-
 .portfolio-modal .modal-content button {
   cursor: pointer;
 }
-
 .portfolio-modal .close-modal {
   position: absolute;
   top: 25px;
@@ -333,11 +303,9 @@ a:hover, a:focus, a:active {
   cursor: pointer;
   background-color: transparent;
 }
-
 .portfolio-modal .close-modal:hover {
   opacity: 0.3;
 }
-
 .portfolio-modal .close-modal .lr {
   /* Safari and Chrome */
   z-index: 1051;
@@ -349,7 +317,6 @@ a:hover, a:focus, a:active {
   transform: rotate(45deg);
   background-color: #212529;
 }
-
 .portfolio-modal .close-modal .lr .rl {
   /* Safari and Chrome */
   z-index: 1052;
@@ -360,13 +327,11 @@ a:hover, a:focus, a:active {
   transform: rotate(90deg);
   background-color: #212529;
 }
-
 .timeline {
   position: relative;
   padding: 0;
   list-style: none;
 }
-
 .timeline:before {
   position: absolute;
   top: 0;
@@ -374,25 +339,21 @@ a:hover, a:focus, a:active {
   left: 40px;
   width: 2px;
   margin-left: -1.5px;
-  content: '';
+  content: "";
   background-color: #e9ecef;
 }
-
 .timeline > li {
   position: relative;
   min-height: 50px;
   margin-bottom: 50px;
 }
-
 .timeline > li:after, .timeline > li:before {
   display: table;
-  content: ' ';
+  content: " ";
 }
-
 .timeline > li:after {
   clear: both;
 }
-
 .timeline > li .timeline-panel {
   position: relative;
   float: right;
@@ -400,21 +361,18 @@ a:hover, a:focus, a:active {
   padding: 0 20px 0 100px;
   text-align: left;
 }
-
 .timeline > li .timeline-panel:before {
   right: auto;
   left: -15px;
   border-right-width: 15px;
   border-left-width: 0;
 }
-
 .timeline > li .timeline-panel:after {
   right: auto;
   left: -14px;
   border-right-width: 14px;
   border-left-width: 0;
 }
-
 .timeline > li .timeline-image {
   position: absolute;
   z-index: 100;
@@ -428,46 +386,38 @@ a:hover, a:focus, a:active {
   border-radius: 100%;
   background-color: #5e85b9;
 }
-
 .timeline > li .timeline-image h4 {
   font-size: 10px;
   line-height: 14px;
   margin-top: 12px;
 }
-
 .timeline > li.timeline-inverted > .timeline-panel {
   float: right;
   padding: 0 20px 0 100px;
   text-align: left;
 }
-
 .timeline > li.timeline-inverted > .timeline-panel:before {
   right: auto;
   left: -15px;
   border-right-width: 15px;
   border-left-width: 0;
 }
-
 .timeline > li.timeline-inverted > .timeline-panel:after {
   right: auto;
   left: -14px;
   border-right-width: 14px;
   border-left-width: 0;
 }
-
 .timeline > li:last-child {
   margin-bottom: 0;
 }
-
 .timeline .timeline-heading h4 {
   margin-top: 0;
   color: inherit;
 }
-
 .timeline .timeline-heading h4.subheading {
   text-transform: none;
 }
-
 .timeline .timeline-body > ul,
 .timeline .timeline-body > p {
   margin-bottom: 0;
@@ -504,7 +454,6 @@ a:hover, a:focus, a:active {
     text-align: left;
   }
 }
-
 @media (min-width: 992px) {
   .timeline > li {
     min-height: 150px;
@@ -526,7 +475,6 @@ a:hover, a:focus, a:active {
     padding: 0 20px 20px;
   }
 }
-
 @media (min-width: 1200px) {
   .timeline > li {
     min-height: 170px;
@@ -546,7 +494,6 @@ a:hover, a:focus, a:active {
     padding: 0 100px 20px 20px;
   }
 }
-
 section#contact {
   max-width: 100%;
   background-color: #5e85b9;
@@ -555,56 +502,46 @@ section#contact {
   background-position: center;
   background-size: 1000px 500px;
 }
-
 section#contact .section-heading {
   color: #fff;
 }
-
 section#contact .form-group {
   margin-bottom: 25px;
 }
-
 section#contact .form-group input,
 section#contact .form-group textarea {
   padding: 20px;
 }
-
 section#contact .form-group input.form-control {
   height: auto;
 }
-
 section#contact .form-group textarea.form-control {
   height: 248px;
 }
-
 section#contact .form-control:focus {
   border-color: #5e85b9;
   -webkit-box-shadow: none;
   box-shadow: none;
 }
-
 section#contact ::-webkit-input-placeholder {
   font-weight: 700;
   color: #ced4da;
-  font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  font-family: "Saira Extra Condensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
-
 section#contact :-moz-placeholder {
   font-weight: 700;
   color: #ced4da;
-  font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  font-family: "Saira Extra Condensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
-
 section#contact ::-moz-placeholder {
   font-weight: 700;
   color: #ced4da;
-  font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  font-family: "Saira Extra Condensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
-
 section#contact :-ms-input-placeholder {
   font-weight: 700;
   color: #ced4da;
-  font-family: 'Saira Extra Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  font-family: "Saira Extra Condensed", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
 #hideAll {
@@ -615,8 +552,7 @@ section#contact :-ms-input-placeholder {
   top: 0px;
   bottom: 0px;
   background-color: #5e85b9;
-  z-index: 2000;
-  /* Higher than anything else in the document */
+  z-index: 2000; /* Higher than anything else in the document */
 }
 
 .spinner {
