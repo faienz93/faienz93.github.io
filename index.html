@@ -1,1196 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 
 <head>
-
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="Portfolio di Antonio Faienza">
-  <meta name="author" content="Antonio Faienza">
-  <link href="img/profile_logo.png" rel="shortcut icon" type="image/vnd.microsoft.icon">
-  <title>Antonio Faienza - Portfolio </title>
-
-
-  <title>Antonio Faienza Portfolio</title>  
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom fonts for this template -->
-  <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet">
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
-
-  <!-- Custom styles for this template -->
-  <link href="css/resume.min.css" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antonio Faienza, Senior Software Engineer</title>
+  <meta name="description" content="Sviluppo applicazioni enterprise full-stack e architetture cloud-native su AWS e Azure. Autore di AutoBeauty, app open source per la manutenzione dell'auto.">
+  <link rel="canonical" href="https://faienz93.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:url" content="https://faienz93.github.io/">
+  <meta property="og:title" content="Antonio Faienza, Senior Software Engineer">
+  <meta property="og:description" content="Applicazioni enterprise full-stack e architetture cloud-native su AWS e Azure.">
+  <meta property="og:image" content="https://faienz93.github.io/site/img/anteprima.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/profile_logo.png" type="image/png">
+  <link rel="preload" href="site/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site/site.css">
 </head>
 
-<body id="page-top">
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
 
-  <!-- TODO https://getbootstrap.com/docs/4.3/components/spinners/
-  https://stackoverflow.com/questions/3629762/display-html-page-after-loading-complete/3629799#3629799 -->
-  <div style="display: none" id="hideAll">&nbsp;
-    <div class="d-flex justify-content-center">
-      <div class="spinner-grow spinner" role="status" id="grow">
-        <span class="sr-only">Loading...</span>
+  <header class="hero">
+    <div class="intro">
+      <nav aria-label="Sezioni">
+        <a href="#autobeauty">AutoBeauty</a>
+        <a href="#competenze">Competenze</a>
+        <a href="#percorso">Percorso</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+      <div>
+        <div class="who">
+          <img src="site/img/antonio-faienza.webp" width="180" height="180" alt="Ritratto di Antonio Faienza">
+          <div>Antonio Faienza <span>Senior Software Engineer, Bologna</span></div>
+        </div>
+        <h1>Sviluppo applicazioni enterprise, dal frontend al cloud</h1>
+        <p class="lead">Da oltre 5 anni progetto e porto in produzione software full-stack, app mobile e pipeline dati su AWS e Azure.</p>
       </div>
-
+      <div class="links">
+        <a class="button" href="#contatti">Scrivimi</a>
+        <a href="https://github.com/faienz93">GitHub</a>
+        <a href="https://www.linkedin.com/in/antonio-faienza-526282b1/">LinkedIn</a>
+      </div>
     </div>
-    <div class="d-flex justify-content-center">
-      <span class="spinner">Loading...</span>
+    <div class="stage">
+      <img src="site/img/autobeauty-home.webp" width="780" height="1600" alt="AutoBeauty, schermata Home: tre manutenzioni registrate e avviso di manutenzione necessaria">
+      <img src="site/img/autobeauty-lista.webp" width="780" height="1600" alt="AutoBeauty, lista degli interventi: revisione, tagliando e gomme con data, chilometri e costo">
     </div>
+  </header>
 
-  </div>
-
-
-
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-    <a class="navbar-brand js-scroll-trigger" href="#page-top">
-      <span class="d-block d-lg-none">Antonio Faienza</span>
-      <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/profile.jpg" alt="">
-      </span>
-    </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#about">About</a>
-        </li>
-        <!-- <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
-        </li> -->
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#publications">Publications</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#portfolio">Portfolio</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#contact">Contact</a>
-        </li>
-        <li class="nav-item">
-          <a target="_self" class="nav-link" href="download/AntonioFaienzaCV.pdf"
-            download="AntonioFaienzaCV.pdf">Download</a>
-        </li>
-      </ul>
-    </div>
-  </nav>
-
-  <div class="container-fluid p-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="about">
-      <div class="w-100">
-        <h1 class="mb-0">Antonio
-          <span class="text-primary">Faienza</span>
-        </h1>
-        <div class="subheading mb-5">Via Spartaco 11 · Bologna, BO 40138 · (+39) 3383645260 ·
-          <a href="mailto:afaienza93@gmail.com">afaienza93@gmail.com</a>
+  <main id="contenuto">
+    <section class="wrap split" id="autobeauty">
+      <h2>AutoBeauty</h2>
+      <div>
+        <p>È la mia app gratuita e open source per tenere traccia della manutenzione dell'auto. Registri tagliandi, gomme e revisioni, e l'app ti dice quando tocca al prossimo intervento.</p>
+        <p>Funziona offline e non chiede un account. I dati restano sul telefono, e li puoi esportare in CSV quando vuoi.</p>
+        <dl class="facts">
+          <div><dt>Gomme</dt><dd>Avviso oltre i 10.000 km dall'ultimo cambio</dd></div>
+          <div><dt>Tagliando</dt><dd>Avviso oltre i 15.000 km o dopo 2 anni</dd></div>
+          <div><dt>Revisione</dt><dd>Avviso dopo 24 mesi</dd></div>
+        </dl>
+        <p>L'ho sviluppata con React, TypeScript, Ionic e Capacitor. I dati sono salvati in locale con PouchDB. A ogni pull request GitHub Actions esegue lint, build e test.</p>
+        <div class="links" style="margin-top:24px">
+          <a class="button" href="https://github.com/faienz93/AutoBeauty">Guarda il codice</a>
+          <a href="autobeauty/privacy-policy.html">Privacy policy dell'app</a>
         </div>
-        <p class="lead mb-5">Nato a Torremaggiore, in
-          provincia di Foggia nel 1993. Laureato in Informatica per il Management. Appassionato di
-          programmazione sia front front-end che back-end. Con meticolistà, testardagine e propensione al lavoro di
-          gruppo, cerca sempre di raggiungere gli obiettivi prefissati</p>
-        <div class="social-icons">
-          <a href="https://www.linkedin.com/in/antonio-faienza-526282b1/">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <!-- <a href="https://plus.google.com/u/0/113310871987575305746/posts">
-            <i class="fab fa-google-plus"></i>
-          </a> -->
-          <a href="https://github.com/faienz93/">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://twitter.com/afaienza93">
-            <i class="fab fa-twitter"></i>
-          </a>
-          <a href="https://www.facebook.com/antonio.faienza">
-            <i class="fab fa-facebook-f"></i>
-          </a>
-        </div>
+        <p class="note">Le schermate in alto mostrano dati di esempio.</p>
       </div>
     </section>
 
-    <!-- <hr class="m-0">
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="interests">
-      <div class="w-100">
-        <h2 class="mb-5">Interests</h2>
-        <p>Apart from being a web developer, I enjoy most of my time being outdoors. In the winter, I am an avid skier and novice ice climber. During the warmer months here in Colorado, I enjoy mountain biking, free climbing, and kayaking.</p>
-        <p class="mb-0">When forced indoors, I follow a number of sci-fi and fantasy genre movies and television shows, I am an aspiring chef, and I spend a large amount of my free time exploring the latest technology advancements in the front-end web development world.</p>
+    <section class="wrap split" id="competenze">
+      <h2>Competenze</h2>
+      <div>
+        <p style="margin-bottom:36px">Ho lavorato con clienti nei settori utility, automotive, fashion, media, assicurativo e AdTech.</p>
+        <dl class="stack">
+          <div><dt>Frontend e mobile</dt><dd>Angular, React, Ionic, Capacitor</dd></div>
+          <div><dt>Backend</dt><dd>Python (FastAPI, Flask), Node.js (Express), Java Spring Boot</dd></div>
+          <div><dt>Cloud</dt><dd>AWS (Lambda, Step Functions, DynamoDB, SQS, SNS), Azure</dd></div>
+          <div><dt>DevOps</dt><dd>Kubernetes, Docker, GitLab CI/CD, Serverless Framework</dd></div>
+          <div><dt>Dati</dt><dd>MySQL, MongoDB, DynamoDB, HDFS, Hive</dd></div>
+        </dl>
       </div>
-    </section> -->
+    </section>
 
-    <hr class="m-0">
+    <section class="wrap split" id="percorso">
+      <h2>Percorso</h2>
+      <ol class="path">
+        <li><time datetime="2023">2023</time><div>
+          <h3>Certified Kubernetes Application Developer (CKAD)</h3>
+          <p>The Linux Foundation</p></div></li>
+        <li><time datetime="2020-01">Gennaio 2020</time><div>
+          <h3>Business Analyst Specialist, Iconsulting</h3>
+          <p>Dopo lo stage del 2019. Architettura big data in ambito assicurativo, con Flume, Hive, Impala e HDFS.</p></div></li>
+        <li><time datetime="2019-12">Dicembre 2019</time><div>
+          <h3>Laurea magistrale in Informatica, Università di Bologna</h3>
+          <p>110 e lode, curriculum Informatica per il Management. Tesi: <a href="https://amslaurea.unibo.it/19607/">una dashboard di location intelligence per il retail</a>.</p></div></li>
+        <li><time datetime="2019">2019</time><div>
+          <h3>Due pubblicazioni</h3>
+          <p><a href="https://doi.org/10.13140/RG.2.2.11866.29120" lang="en">Build an open-source web platform based on OpenLayers, Express and NoSQL DB</a></p>
+          <p><a href="https://doi.org/10.13140/RG.2.2.21732.83848" lang="en">Performance analysis of ZigBee sensor networks</a></p></div></li>
+        <li><time datetime="2016-03">Marzo 2016</time><div>
+          <h3>Laurea triennale in Informatica per il Management, Università di Bologna</h3>
+          <p>Tesi: <a href="https://amslaurea.unibo.it/10452/">un sistema per localizzare oggetti tramite beacon</a>.</p></div></li>
+        <li><time datetime="2015-11">Nov 2015 - feb 2016</time><div>
+          <h3>Programmatore junior, AltaVia</h3>
+          <p>App Android e pagine web in AngularJS e C#, con SQL Server.</p></div></li>
+      </ol>
+    </section>
 
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="education">
-      <div class="w-100">
-        <h2 class="mb-5">Education</h2>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">Alma Mater Studiorum - Università di Bologna </h3>
-            <div class="subheading mb-3">Scuola di SCIENZE </div>
-            <div class="bold-detail">Informatica - Laurea Magistrale - Curriculum B: Informatica per il Management
-            </div>
-            <p>Il Corso di Laurea permette di diventare esperti che coniugano competenze di Informatica con competenze
-              manageriali, capaci di dialogare con tutti gli attori del contesto ICT e di guidare team eterogenei.</p>
-            <p>Tesi: <a href="https://amslaurea.unibo.it/19607/">Progettazione ed Implementazione di una Dashboard di Location Intelligence in Ambito
-                Retail</a></p>
-            <div class="italic-detail">Voto laurea: 110L</div>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">Dicembre 2019</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">Alma Mater Studiorum - Università di Bologna </h3>
-            <div class="subheading mb-3">Scuola di SCIENZE </div>
-            <div class="bold-detail">Informatica - Laurea Triennale - Informatica per il Management </div>
-            <p>Il Corso di Laurea ha come obiettivo creare figure professionali che, grazie alla preparazione
-              interdisciplinare fornita, possiedano conoscenze sulle tecnologie dell'informazione sviluppando capacità
-              manageriali per poter gestire gli aspetti tecnologici, economici, giuridici e sociali di un'azienda.</p>
-            <p>Tesi: <a href="https://amslaurea.unibo.it/10452/">Progettazione ed Implementazione di un sistema di
-                localizzazione di oggetti tramite Beacon</a></p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">Marzo 2016</span>
-          </div>
-        </div>
-
-        <div class="resume-content">
-          <h3 class="mb-0">Liceo Scientifico Nicola Fiani</h3>
-          <div class="subheading mb-3">Diploma</div>
-          <!-- <div>Computer Science - Web Development Track</div> -->
-          <!-- <p>GPA: 3.23</p> -->
-        </div>
-        <div class="resume-date text-md-right">
-          <span class="text-primary">Luglio 2012</span>
+    <section class="wrap split contact" id="contatti">
+      <div>
+        <h2>Contatti</h2>
+        <div class="links">
+          <a href="mailto:afaienza93@gmail.com">afaienza93@gmail.com</a>
+          <a href="https://www.linkedin.com/in/antonio-faienza-526282b1/">LinkedIn</a>
+          <a href="https://github.com/faienz93">GitHub</a>
         </div>
       </div>
-
-  </div>
-  </section>
-
-
-  <hr class="m-0">
-
-  <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="publications">
-    <div class="w-100">
-      <h2 class="mb-5">Publications</h2>
-      <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-        <div class="resume-content">
-          <h3 class="mb-0">Build an open-source web platform based on OpenLayers, Express and NoSQL DB</h3>
-          <div class="subheading mb-3">DOI: <a
-              href="https://www.researchgate.net/publication/334988283_Build_an_open-source_web_platform_based_on_OpenLayers_Express_and_NoSQL_DB?channel=doi&linkId=5d49309b299bf1995b695d09&showFulltext=true">10.13140/RG.2.2.11866.29120</a>
-          </div>
-        </div>
-        <div class="resume-date text-md-right">
-          <span class="text-primary">Agosto 2019</span>
-        </div>
-      </div>
-      <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-        <div class="resume-content">
-          <h3 class="mb-0">Performance analysis of ZigBee sensor networks</h3>
-          <div class="subheading mb-3">DOI: <a
-              href="https://www.researchgate.net/publication/331357184_Performance_analysis_of_ZigBee_sensor_networks?channel=doi&linkId=5c758ae1a6fdcc47159e6181&showFulltext=true">10.13140/RG.2.2.21732.83848</a>
-          </div>
-          <!-- <div>Computer Science - bachelor degree - Informatica per il Management </div>
-            <p>Tesi: <a href="https://amslaurea.unibo.it/10452/">Progettazione ed Implementazione di un sistema di localizzazione di oggetti tramite Beacon</a></p> -->
-        </div>
-        <div class="resume-date text-md-right">
-          <span class="text-primary">Febbraio 2019</span>
-        </div>
-      </div>
-    </div>
-
-    </div>
-  </section>
-
-  <hr class="m-0">
-
-  <section class="resume-section p-3 p-lg-5 d-flex justify-content-center" id="experience">
-    <div class="w-100">
-      <h2 class="mb-5">Experience</h2>
-
-      <div class="resume-section p-3 p-lg-5 d-flex justify-content-center">
-        <div class="row">
-          <div class="col-lg-12">
-            <ul class="timeline">
-              <li>
-                <div class="timeline-image">
-                  <img class="rounded-circle img-fluid" src="img/experience/altavia.png" alt="">
-                </div>
-                <div class="timeline-panel">
-                  <div class="timeline-heading">
-                    <h4>Novembre 2015 - Febbraio 2016</h4>
-                    <h4 class="subheading">AltaVia</h4>
-                    <h5 class="subheading">Programmatore Junior</h5>
-                  </div>
-                  <div class="timeline-body">
-                    <p class="text-muted">Realizzazione, nella fase iniziale del lavoro, di parte di un applicazione
-                      Android.
-                      Successiva creazione di pagine web-responsive attinenti al software proprietario dell'azienda in
-                      AngularJS e C# sfruttando database SQL Server e librerie come NHibernate e LINQ.</p>
-                  </div>
-                </div>
-              </li>
-              <li class="timeline-inverted">
-                <div class="timeline-image">
-                  <img class="rounded-circle img-fluid" src="img/experience/iconsulting.png" alt="">
-                </div>
-                <div class="timeline-panel">
-                  <div class="timeline-heading">
-                    <h4>Febbraio 2019 - Dicembre 2019</h4>
-                    <h4 class="subheading">Iconsulting</h4>
-                    <h5 class="subheading">Stagista</h5>
-                  </div>
-                  <div class="timeline-body">
-                    <p class="text-muted">Realizzazione di una dashboard innovativa in ambito retail. Tale dashboard si
-                      pone come obiettivo quello di mostrare su mappa gli attuali punti vendita esistenti di un’azienda
-                      che opera nel settore moda. Il fine ultimo è quello di definire nuovi potenziali punti vendita
-                      sulla base dei dati di sell-out con tecniche di Machine Learning. </p>
-                  </div>
-                </div>
-              </li>
-              <li class="timeline-panel">
-                <div class="timeline-image">
-                  <img class="rounded-circle img-fluid" src="img/experience/iconsulting.png" alt="">
-                </div>
-                <div class="timeline-panel">
-                  <div class="timeline-heading">
-                    <h4>Gennaio 2020</h4>
-                    <h4 class="subheading">Iconsulting</h4>
-                    <h5 class="subheading">Business Analyst specialist</h5>
-                  </div>
-                  <div class="timeline-body">
-                    <p class="text-muted">
-                      Mantenimento dell’architettura BigData Unipol, mediante l’utilizzo di tecnologie quali Flume (Streaming), Hive/Impala e HDFS.
-                    </p>
-                  </div>
-                </div>
-              </li>
-              <!-- <li>
-                  <div class="timeline-image">
-                    <img class="rounded-circle img-fluid" src="img/experience/3.jpg" alt="">
-                  </div>
-                  <div class="timeline-panel">
-                    <div class="timeline-heading">
-                      <h4>December 2012</h4>
-                      <h4 class="subheading">Transition to Full Service</h4>
-                    </div>
-                    <div class="timeline-body">
-                      <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed, incidunt et ea quo dolore laudantium consectetur!</p>
-                    </div>
-                  </div>
-                </li> -->
-              <!-- <li class="timeline-inverted">
-                  <div class="timeline-image">
-                    <img class="rounded-circle img-fluid" src="img/experience/4.jpg" alt="">
-                  </div>
-                  <div class="timeline-panel">
-                    <div class="timeline-heading">
-                      <h4>July 2014</h4>
-                      <h4 class="subheading">Phase Two Expansion</h4>
-                    </div>
-                    <div class="timeline-body">
-                      <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed, incidunt et ea quo dolore laudantium consectetur!</p>
-                    </div>
-                  </div>
-                </li> -->
-              <li class="timeline-inverted">
-                <div class="timeline-image">
-                  <h4>Diventa parte
-                    <br>della mia
-                    <br>storia!</h4>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </section>
-
-  <hr class="m-0">
-
-  <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="skills">
-    <div class="w-100">
-      <h2 class="mb-5">Skills</h2>
-
-      <div class="row">
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Client Side &amp; Tools</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fab fa-html5"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-css3-alt"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-js-square"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-angular"></i>
-            </li>
-
-            <li class="list-inline-item">
-              <i class="fab fa-sass"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-gulp"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-bootstrap"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-npm"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Xpath
-            </li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              PeerJS
-            </li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              JQuery
-            </li>
-            <li>
-          </ul>
-        </div>
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Server Side </div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fab fa-python"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-php"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-node-js"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-scikit-learn"></i>
-            </li>
-          </ul>
-
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Flask
-            </li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Expressjs
-            </li>
-            <li>
-          </ul>
-        </div>
-
-
-        <!-- Object Oriented -->
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Object Oriented</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fab fa-java"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              GWT</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              ANTLR</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Jolie</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Android</li>
-          </ul>
-        </div>
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Object Oriented</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              C++
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              OpenGL</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Arduino</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Jolie</li>
-            <li>
-
-          </ul>
-        </div>
-
-        <!-- Database -->
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Database</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fas fa-database"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              MYSQL</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              MongoDB</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              PostGIS (Postgres)</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              SPARQL</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Turtle</li>
-          </ul>
-        </div>
-
-        <!-- Maps -->
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Maps</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fas fa-map-marked"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              OpenLayer</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Leaflet</li>
-          </ul>
-        </div>
-
-        <!-- Web Service -->
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Web Services</div>
-          <!-- <div class="subheading mb-3">Web Services</div> -->
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fas fa-network-wired"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              REST</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              SOAP</li>
-          </ul>
-        </div>
-
-        <!-- Internet of Things -->
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">IoT</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fas fa-robot"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Zigbee</li>
-          </ul>
-        </div>
-
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Software Engineer</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fas fa-project-diagram"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              UML</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Camunda BPMN</li>
-          </ul>
-        </div>
-
-        <!-- Tool -->
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Tool</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fas fa-tools"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Blender</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              MeshLab</li>
-          </ul>
-        </div>
-        
-        <!-- Apache -->
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Big Data</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fas fa-chart-line"></i>
-            </li>
-          </ul>
-          
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Hive</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Impala</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              HDFS</li>
-          </ul>
-        </div>
-
-        <!-- Machine Learning -->
-        <div class="col-md-6 col-sm-6 col-xs-12">
-          <div class="heading mb-3">Machine Learning</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fas fa-cogs"></i>
-            </li>
-          </ul>
-          <div class="subheading mb-3">Details</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              scikit-learn</li>
-
-          </ul>
-        </div>
-      </div>
-    </div>
-
-
-    </div>
-
-  </section>
-
-  <hr class="m-0">
-
-
-
-  <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="portfolio">
-    <div class="w-100">
-      <h2 class="mb-5">Portfolio</h2>
-      <div class="row">
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal1">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/01-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>Forza 4</h4>
-            <p class="text-muted">Programmazione Internet</p>
-          </div>
-        </div>
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal2">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/02-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>Faraza</h4>
-            <p class="text-muted">Basi di Dati</p>
-          </div>
-        </div>
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal3">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/03-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>Very Symple</h4>
-            <p class="text-muted">Ingegneria del Software</p>
-          </div>
-        </div>
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal4">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/04-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>Raschietto</h4>
-            <p class="text-muted">Tecnologie Web</p>
-          </div>
-        </div>
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal5">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/05-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>Fondout Beacon</h4>
-            <p class="text-muted">Laboratorio Applicazioni Mobili</p>
-          </div>
-        </div>
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal6">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/06-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>P2PMaze</h4>
-            <p class="text-muted">Sistemi Peer to Peer</p>
-          </div>
-        </div>
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal7">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/07-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>Openlayers Platform</h4>
-            <p class="text-muted">Sistemi Mobili</p>
-          </div>
-        </div>
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal8">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/08-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>Time Schedul</h4>
-            <p class="text-muted">Rappresentazione della conosenza</p>
-          </div>
-        </div>
-        <div class="col-md-4 col-sm-6 portfolio-item">
-          <a class="portfolio-link" data-toggle="modal" href="#portfolioModal9">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/09-logo-small.png" alt="">
-          </a>
-          <div class="portfolio-caption">
-            <h4>Acquisto Immobili</h4>
-            <p class="text-muted">Ingegneria del Software Orientato ai servizi</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <hr class="m-0">
-  <!-- Email Contact -->
-  <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="contact">
-    <div class="w-100">
-      <h2 class="mb-5">Contact Me</h2>
-      <div class="row">
-        <div class="col-lg-12">
-          <form id="contactForm" name="sentMessage" novalidate="novalidate"
-                action="https://formspree.io/xoqeonrr" method="POST">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="form-group">
-                  <input class="form-control" id="name" type="text" placeholder="Your Name *" required="required"
-                    data-validation-required-message="Please enter your name." name="name">
-                  <p class="help-block text-danger"></p>
-                </div>
-                <div class="form-group">
-                  <input class="form-control" id="email" type="email" placeholder="Your Email *" required="required"
-                    data-validation-required-message="Please enter your email address." name="_replyto">
-                  <p class="help-block text-danger"></p>
-                </div>
-                <div class="form-group">
-                  <input class="form-control" id="telephone" type="telephone" placeholder="Your Phone *" required="required"
-                    data-validation-required-message="Please enter your phone number." name="telephone">
-                  <p class="help-block text-danger"></p>
-                </div>
-                <div class="form-group">                    
-                    <input class="form-control" id="subject" type="hidden" placeholder="Subject" required="required"
-                    data-validation-required-message="Please add a Subject." name="_subject" value="Nuovo messaggio dal sito personale">
-                </div>
-              </div>
-              <div class="col-md-6">                
-                <div class="form-group">
-                  <textarea class="form-control" id="message" placeholder="Your Message *" required
-                    data-validation-required-message="Please enter a message." name="message"></textarea>
-                  <p class="help-block text-danger"></p>
-                </div>
-              </div>
-              <div class="clearfix"></div>
-              <div class="col-lg-12 text-center">
-                <div id="success"></div>
-                <button id="sendMessageButton" class="btn btn-primary btn-xl text-uppercase" type="submit"
-                  value="Send">Send
-                  Message</button>
-              </div>
-            </div>
-          </form>
-          <!-- <form action="https://formspree.io/afaienza93@gmail.com" method="POST">
-            <label>
-              Your Name:
-              <input type="text" name="name">
-            </label>
-            <label>
-              Your Email:
-              <input type="email" name="_replyto">
-            </label>
-            <label>
-              Message:
-              <textarea name="message"></textarea>
-            </label>
-            <input type="submit" value="Send">
-          </form> -->
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-
-  <!-- Portfolio Modals -->
-
-  <!-- Modal 1 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">Forza 4</h2>
-                <p class="item-intro text-muted">Programmazione Internet</p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/01-logo.png" alt="">
-                <p>L'Applicazione Forza 4 simula l'omonimo gioco su una macchina virtuale in modo interattivo. Scopo del
-                  gioco è riuscire a fare una combinazione di quattro pedine in successione.</p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: Java, MySql</li>
-                  <!-- <li>Category: Programmazione</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 2 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">Faraza</h2>
-                <p class="item-intro text-muted">Basi di Dati</p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/02-logo.png" alt="">
-                <p>Realizzazione di un gestionale per la prenotazione di partite di calcetto. Due modalità di accesso:
-                  utente (prenota partite sia pubbliche che private e si può iscrivere a tornei vari); centro sportivo
-                  (organizza tornei).</p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: PHP, MySql, Bootstrap, CSS</li>
-                  <!-- <li>Category: Graphic Design</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 3 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">Very Symple</h2>
-                <p class="item-intro text-muted">Ingegneria del Software </p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/03-logo.png" alt="">
-                <p>Realizzazione di un social-network in GWT che da la possibilità agli utenti di postare messaggi in
-                  stile twitter selezionando una categoria. Due modalità di accesso: utente (può aggiungere e cancellare
-                  amici); admin (gestisce messaggie categorie). </p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: UML, GWT</li>
-                  <!-- <li>Category: Identity</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 4 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">Raschietto</h2>
-                <p class="item-intro text-muted"> Tecnologie Web </p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/04-logo.png" alt="">
-                <p>Ideazione di un sito che mira a estrapolare informazioni sia automaticamente che manualmente per
-                  mezzo del Web Scraping: estrazione dati usando la tecnologia XPath. Tali informazioni una volta
-                  mandate al server (Sparql), possono essere lette.</p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: HTML, JQuery, PHP, SPARL, CSS, Bootstrap, XPath</li>
-                  <!-- <li>Category: Branding</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 5 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">Project Name</h2>
-                <p class="item-intro text-muted">Lorem ipsum dolor sit amet consectetur.</p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/05-logo.png" alt="">
-                <p>L'intento dell'applicazione è quello di fornire una serie di funzioni all'utente che consentano di
-                  tracciare la posizione di oggetti (chiavi, portafogli), il tutto sfruttando un'architettura client
-                  server, utilizzando un database relazionale e linguaggio SQL.</p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: Android, MySql</li>
-                  <!-- <li>Category: Website Design</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 6 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">P2PMaze</h2>
-                <p class="item-intro text-muted"> Sistemi Peer to Peer</p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/06-logo.png" alt="">
-                <p>L'obiettivo del gioco è riuscire a risolvere il labirinto usando la logica. Il giocataore, che può
-                  muoversi con le frecce della tastiera, dovrà superare i vari ostacoli per riuscire ad arrivare al
-                  tesoro. Ha a disposizione tre vite per raggiungere il suo obiettivo finale. Si può giocare in
-                  Singleplayer o Multiplayer. In quest'ultimo caso ci si dovrà registrare e selezionare uno dei peer
-                  disponibili, se ne esistono.</p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: PeerJS, Javascript, Bootstrap</li>
-                  <!-- <li>Category: Photography</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 7 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal7" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">Openlayers Platform</h2>
-                <p class="item-intro text-muted"> Sistemi Mobili</p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/07-logo.png" alt="">
-                <p> Lo scopo di questo report è quello di dettagliare un progetto realizzato per il dipartimento di
-                  Informatica di Bologna. Esso prevede l’inserimento di esperimenti e in un secondo momento la loro
-                  visualizzazione su mappa sulla base delle preferenze dell’utente loggato nel sistema e del valore
-                  delle metriche. </p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: Openlayers, Express, Handlebars, Node </li>
-                  <!-- <li>Category: Photography</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-  <!-- Modal 8 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal8" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">Openlayers Platform</h2>
-                <p class="item-intro text-muted"> Sistemi Mobili</p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/08-logo.png" alt="">
-                <p> Realizzazione di una piattaforma per la generazione degli orari scolastici del dipartimento di
-                  Informatica basandosi su regole di rule-engine. Lo scopo è quello di creare delle soluzioni che siano
-                  adeguate sia agli studneti che ai professori. Questi ultimi saranno in grado di definire dei vincoli
-                  come ad esempio preferenze per specifici giorni piuttosto che altri. </p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: Flask, rule-reactor, Javascript, Fuseky, Semantic Web </li>
-                  <!-- <li>Category: Photography</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 9 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal9" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-8 mx-auto">
-              <div class="modal-body">
-                <!-- Project Details Go Here -->
-                <h2 class="text-uppercase">Acquisto Immobili</h2>
-                <p class="item-intro text-muted"> Ingegneria del Software Orientato ai servizi</p>
-                <img class="img-fluid d-block mx-auto" src="img/portfolio/09-logo.png" alt="">
-                <p> L’obiettivo di questo progetto è quello di illustrare il funzionamento dei Web
-                  Services attraverso la modellazione e la successiva implementazione di una realtà che
-                  prevede la compravendita di un immobile in un contesto dove c’è interazione fra tre
-                  attori: l’acquirente, il venditore ed ACME, l’agenzia immobiliare. Questo scenario
-                  inoltre, mette in atto lo scambio di messaggi con altri Web Services, che nello
-                  specifico sono la banca, il catasto e il servizio distanze, al fine di dare una chiara
-                  dimostrazione dell’interoperabilità tra diverse tecnologie. </p>
-                <ul class="list-inline">
-                  <!-- <li>Date: January 2017</li> -->
-                  <li>Linguaggi/tecnologie usate: SOAP, REST, Java, Jolie </li>
-                  <!-- <li>Category: Photography</li> -->
-                </ul>
-                <button class="btn btn-primary" data-dismiss="modal" type="button">
-                  <i class="fas fa-times"></i>
-                  Close Project</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  </div>
-
-  <script type="text/javascript">
-    document.getElementById("hideAll").style.display = "block";
-    window.onload = function () { document.getElementById("hideAll").style.display = "none"; }
-  </script>
-
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Contact form JavaScript -->
-  <script src="js/jqBootstrapValidation.js"></script>
-  <!-- <script src="js/contact_me.js"></script> -->
-
-  <!-- Custom scripts for this template -->
-  <script src="js/resume.min.js"></script>
-
-
-
+      <form action="https://formspree.io/xoqeonrr" method="POST">
+        <input type="hidden" name="_subject" value="Nuovo messaggio dal sito personale">
+        <label>Nome <input name="name" autocomplete="name" required></label>
+        <label>Email <input type="email" name="_replyto" autocomplete="email" required></label>
+        <label class="full">Messaggio <textarea name="message" required></textarea></label>
+        <button type="submit">Invia messaggio</button>
+      </form>
+    </section>
+  </main>
 </body>
 
 </html>
