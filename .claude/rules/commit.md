@@ -2,8 +2,9 @@
 
 Git only. Everything else is in [behaviour.md](./behaviour.md).
 
-- **Work on `master`.** Commit directly on `master`: no feature branches, no pull requests. A push
-  publishes the site.
+- **Work on a branch.** Cut `feature/<name>`, `fix/<name>` or `chore/<name>` from an up-to-date
+  `master` and open a pull request: GitHub rejects direct pushes to `master`. The maintainer merges
+  it, and the merge publishes the site.
 
 - **Ask before committing.** Propose the commit — what goes in it and the message you intend to
   write — and wait for a yes. Never commit on your own initiative, not even when the work is
